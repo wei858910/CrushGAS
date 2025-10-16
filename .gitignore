@@ -72,3 +72,9 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Too big
+Content/ParagonBoris/*
+Content/ParagonMinions/*
+
+.idea
